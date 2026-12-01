@@ -1,0 +1,13 @@
+PASS real administrative dataset: 7 + 33 + 134 schools
+PASS all 40 label points inside their geometry
+PASS every kelurahan label belongs to its declared district
+PASS zoom thresholds and reverse transitions for viewport bases 5–14
+PASS invalid parent code rejected
+PASS duplicate kelurahan code rejected
+PASS future school record schema accepted, orphan rejected
+PASS 134 schools with unique string NPSN and matching actual parent polygons
+PASS school filters totals and intersections
+PASS school search by NPSN and case-insensitive name
+PASS grid clustering preserves every record exactly once and splits at finer scale
+PASS invalid school parent, wrong geometry, numeric NPSN and duplicates rejected
+12 tests passed

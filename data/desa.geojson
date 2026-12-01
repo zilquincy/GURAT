@@ -1,0 +1,221 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "D0101",
+        "kecamatan_id": "K01",
+        "nama": "Desa Contoh A1",
+        "tipe": "simulasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.864,
+              -6.95
+            ],
+            [
+              106.891,
+              -6.95
+            ],
+            [
+              106.891,
+              -6.92
+            ],
+            [
+              106.864,
+              -6.92
+            ],
+            [
+              106.864,
+              -6.95
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "D0102",
+        "kecamatan_id": "K01",
+        "nama": "Desa Contoh A2",
+        "tipe": "simulasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.864,
+              -6.92
+            ],
+            [
+              106.891,
+              -6.92
+            ],
+            [
+              106.891,
+              -6.89
+            ],
+            [
+              106.864,
+              -6.89
+            ],
+            [
+              106.864,
+              -6.92
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "D0201",
+        "kecamatan_id": "K02",
+        "nama": "Desa Contoh B1",
+        "tipe": "simulasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.891,
+              -6.95
+            ],
+            [
+              106.918,
+              -6.95
+            ],
+            [
+              106.918,
+              -6.92
+            ],
+            [
+              106.891,
+              -6.92
+            ],
+            [
+              106.891,
+              -6.95
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "D0202",
+        "kecamatan_id": "K02",
+        "nama": "Desa Contoh B2",
+        "tipe": "simulasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.891,
+              -6.92
+            ],
+            [
+              106.918,
+              -6.92
+            ],
+            [
+              106.918,
+              -6.89
+            ],
+            [
+              106.891,
+              -6.89
+            ],
+            [
+              106.891,
+              -6.92
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "D0301",
+        "kecamatan_id": "K03",
+        "nama": "Desa Contoh C1",
+        "tipe": "simulasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.918,
+              -6.95
+            ],
+            [
+              106.945,
+              -6.95
+            ],
+            [
+              106.945,
+              -6.92
+            ],
+            [
+              106.918,
+              -6.92
+            ],
+            [
+              106.918,
+              -6.95
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "D0302",
+        "kecamatan_id": "K03",
+        "nama": "Desa Contoh C2",
+        "tipe": "simulasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.918,
+              -6.92
+            ],
+            [
+              106.945,
+              -6.92
+            ],
+            [
+              106.945,
+              -6.89
+            ],
+            [
+              106.918,
+              -6.89
+            ],
+            [
+              106.918,
+              -6.92
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
