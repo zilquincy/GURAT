@@ -1,0 +1,64 @@
+
+# ==============================
+# QGIS
+# ==============================
+QGIS/
+*.qgz
+*.qgs
+*.qmd
+*.qgd
+*.gpkg
+*.gpkg-shm
+*.gpkg-wal
+*.qgs~
+
+# ==============================
+# Partner datasets
+# ==============================
+*.xlsx
+*.xls
+*.csv
+
+data/sekolah.geojson
+data/raw/
+data/private/
+
+# ==============================
+# Credentials and environment
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==============================
+# Dependencies
+# ==============================
+node_modules/
+vendor/
+.venv/
+__pycache__/
+*.pyc
+
+# ==============================
+# Editor
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# Backup and temporary files
+# ==============================
+backup/
+*.zip
+*.bak
+*.tmp
+*.log
+
+# ==============================
+# Operating system
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
